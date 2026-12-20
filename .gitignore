@@ -1,0 +1,9 @@
+# working files: sources, intermediate renders, scripts (kept on the Mac only)
+studio/
+# cards no longer on the page
+media/fallen-faces.*
+media/vigil.*
+media/keeper.*
+media/bone-desert.*
+media/crater-field.*
+.DS_Store
